@@ -1,26 +1,27 @@
 # Surfbird Metrics Dashboard
 
-_Last updated: 2026-12-06 13:48 UTC ·
+_Last updated: 2026-12-07 15:56 UTC ·
 regenerated daily by [`metrics.yml`](.github/workflows/metrics.yml)_
 
 ## npm downloads
 
 | package | last 24h | last 7d | last 30d | total |
 |---|---:|---:|---:|---:|
-| [surfbird](https://www.npmjs.com/package/surfbird) | 13 | 55 | 878 | 878 |
-| [surfbird-mcp](https://www.npmjs.com/package/surfbird-mcp) | 17 | 88 | 973 | 973 |
+| [surfbird](https://www.npmjs.com/package/surfbird) | 7 | 52 | 885 | 885 |
+| [surfbird-mcp](https://www.npmjs.com/package/surfbird-mcp) | 9 | 82 | 982 | 982 |
 
 ## Docker Hub — [terry2010/surfbird](https://hub.docker.com/r/terry2010/surfbird)
 
-| metric | value | Δ since 2026-12-05 |
+| metric | value | Δ since 2026-12-06 |
 |---|---:|---:|
-| pulls | 1,887 | +26 |
+| pulls | 1,901 | +14 |
 | stars | 0 | +0 |
 
 ## Daily history (last 30 entries)
 
 | date | surfbird dl | surfbird-mcp dl | docker pulls | Δ pulls | docker stars |
 |---|---:|---:|---:|---:|---:|
+| 2026-12-07 | 7 | 9 | 1,901 | +14 | 0 |
 | 2026-12-06 | 13 | 17 | 1,887 | +26 | 0 |
 | 2026-12-05 | 10 | 13 | 1,861 | +73 | 0 |
 | 2026-12-04 | 1 | 4 | 1,788 | +77 | 0 |
