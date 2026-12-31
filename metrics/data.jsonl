@@ -43,3 +43,4 @@
 {"date":"2026-12-28","npm":{"surfbird":{"daily":9,"weekly":39,"monthly":230,"total":1044},"surfbird-mcp":{"daily":16,"weekly":86,"monthly":488,"total":1364}},"docker":{"pulls":2659,"stars":0}}
 {"date":"2026-12-29","npm":{"surfbird":{"daily":6,"weekly":43,"monthly":227,"total":1050},"surfbird-mcp":{"daily":13,"weekly":87,"monthly":492,"total":1377}},"docker":{"pulls":2659,"stars":0}}
 {"date":"2026-12-30","npm":{"surfbird":{"daily":6,"weekly":46,"monthly":223,"total":1056},"surfbird-mcp":{"daily":11,"weekly":90,"monthly":488,"total":1388}},"docker":{"pulls":2659,"stars":0}}
+{"date":"2026-12-31","npm":{"surfbird":{"daily":5,"weekly":45,"monthly":220,"total":1061},"surfbird-mcp":{"daily":10,"weekly":82,"monthly":485,"total":1398}},"docker":{"pulls":2660,"stars":0}}
